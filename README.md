@@ -1,16 +1,15 @@
-## Hi there 👋
+.👋 Hi, I'm Sai Niharika
 
-<!--
-**Niharika1002006/Niharika1002006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+.🎓 I am currently pursuing my final year in CSE (Data Science).
 
-Here are some ideas to get you started:
+.🌱 I am currently learning Python and DSA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+.💻 Interested in Software Development, AI, and Web Development.
+
+.🚀 I aim to become a skilled developer and work on real-world projects.
+
+.🤝 Open to collaborating on projects, learning opportunities, and innovative ideas.
+
+.📫 Reach me:Email - sainiharikaaravalapalli@gmail.com , LinkedIn - www.linkedin.com/in/sai-niharika-aravalapalli-956943354
+
+.⚡ I enjoy solving coding challenges and turning ideas into innovations..
